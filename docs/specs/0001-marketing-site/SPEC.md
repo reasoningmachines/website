@@ -16,11 +16,11 @@ Create a readable, playful local marketing preview for Reasoning Machines LLC th
 
 ## CONTEXT
 
-The project was created with installed Kit v3.0.50 using `kit init --output-only`. The repository is https://github.com/reasoningmachines/website. The owner authorized an initial README baseline on main, implementation push on a separate branch, and a ready-for-review PR, The owner subsequently authorized public repository visibility, merging this site PR, GitHub Pages publication on reasoningmachines.co, expected Kit/Mint tags/releases, and necessary Squarespace web DNS changes. Tracking issues, unrelated repositories, purchases, mail/security record changes, and email forwarding remain outside this scope. The README baseline is commit ebf5590791e81da50964421cea13c9598f33b035. Public GitHub organization pages verify Applied Symbolics and Limina Dev; detailed claims about Open Vital and Spectral7 are unverified.
+The project was created with installed Kit v3.0.50 using `kit init --output-only`. The repository is https://github.com/reasoningmachines/website. The owner authorized an initial README baseline on main, implementation push on a separate branch, and a ready-for-review PR, The owner subsequently authorized public repository visibility, merging this site PR, GitHub Pages publication on reasoningmachines.co, expected Kit/Mint tags/releases, and necessary Squarespace web DNS changes. Tracking issues, unrelated repositories, purchases, mail/security record changes, and email forwarding remain outside this scope. The README baseline is commit ebf5590791e81da50964421cea13c9598f33b035. Public GitHub organization pages verify Applied Symbolics and LiminaDev; detailed claims about Open Vital and Spectral7 are unverified.
 
 ## REQUIREMENTS
 
-One responsive page: introduction, Applied Symbolics, Open Vital, Limina Dev, Spectral7, approach, and contact. Warm ivory, near-black, electric orange; editorial typography, generous space, and a bespoke geometric machine illustration. Semantic HTML, visible keyboard focus, reduced motion, and no horizontal overflow. No tracking, backend, invented contact address, customer claims, or legal subsidiary claims.
+One responsive page: introduction, Applied Symbolics, Open Vital, LiminaDev, Spectral7, approach, and contact. Warm ivory, near-black, electric orange; editorial typography, generous space, and a bespoke geometric machine illustration. Semantic HTML, visible keyboard focus, reduced motion, and no horizontal overflow. No tracking, backend, invented contact address, customer claims, or legal subsidiary claims.
 
 ## ACCEPTED PLAN
 
@@ -48,7 +48,7 @@ This spec records the accepted scope and provisional copy boundaries. Testing re
 
 ## Site-family local review (2026-10-31)
 
-A separate authorized local-only pass links the suite through the personal homepage directory. Use public organization profiles for Applied Symbolics, Limina Dev, and Spectral7; the latter is now verified at https://github.com/spectral7-ltd. Add Ambient OS and OpenCarrier as product links under Applied Symbolics. Normalize OpenVital to the approved single-word name and describe its healthcare AI focus, with its separate website forthcoming. No OpenVital URL, product launch, medical claim, contact destination, DNS, or publication is inferred. Cross-repository activation decisions are retained in the personal site's site-family program ledger.
+A separate authorized local-only pass links the suite through the personal homepage directory. Use public organization profiles for Applied Symbolics, LiminaDev, and Spectral7; the latter is now verified at https://github.com/spectral7-ltd. Add Ambient OS and OpenCarrier as product links under Applied Symbolics. Normalize OpenVital to the approved single-word name and describe its healthcare AI focus, with its separate website forthcoming. No OpenVital URL, product launch, medical claim, contact destination, DNS, or publication is inferred. Cross-repository activation decisions are retained in the personal site's site-family program ledger.
 
 The local family-link build, source validation, and Kit project checks passed. Browser review at 320, 390, 768, and 1440 pixels found no overflow and confirmed visible focus for the family links. The changes remain uncommitted in an isolated task worktree; publication remains outside this pass.
 

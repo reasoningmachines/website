@@ -25,7 +25,7 @@ One static page with an introduction, four areas of work, approach, and contact.
 - Spectral7: high-level project positioning is confirmed; a separate website remains unverified.
 - Preferred contact address or other destination; the preview deliberately has none.
 
-Applied Symbolics links to its public organization, Ambient OS, and OpenCarrier marketing sites. Limina Dev links to https://limina-dev.github.io/. The high-level Limina Dev and Spectral7 descriptions follow the owner’s request and authorized project review. No private implementation or customer information is published. Studio and approach copy follow Jameson’s verified published writing; see docs/specs/studio-copy/SPEC.md.
+Applied Symbolics links to its public organization, Ambient OS, and OpenCarrier marketing sites. LiminaDev links to https://limina-dev.github.io/. The high-level LiminaDev and Spectral7 descriptions follow the owner’s request and authorized project review. No private implementation or customer information is published. Studio and approach copy follow Jameson’s verified published writing; see docs/specs/studio-copy/SPEC.md.
 
 ## Publication
 

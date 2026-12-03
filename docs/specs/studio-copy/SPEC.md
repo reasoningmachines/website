@@ -6,11 +6,11 @@ phase: complete
 
 ## Purpose and context
 
-Replace provisional organization descriptions and generic approach copy while preserving the approved page structure, visual design, illustration, navigation, and motion. The owner requested wording grounded in the actual Limina Dev and Spectral7 organizations and in his published blog.
+Replace provisional organization descriptions and generic approach copy while preserving the approved page structure, visual design, illustration, navigation, and motion. The owner requested wording grounded in the actual LiminaDev and Spectral7 organizations and in his published blog.
 
 ## Requirements and accepted plan
 
-Describe Limina Dev as warehouse and logistics software, including the explicitly named mapr/sortr projects. Describe Spectral7 at the category level supported by the authorized repository inventory and README review: applied AI, logistics, communications, and knowledge systems. Do not publish private implementation, customer, infrastructure, product-specification, or operational details. Do not imply availability or commercial outcomes from repository presence.
+Describe LiminaDev as warehouse and logistics software, including the explicitly named mapr/sortr projects. Describe Spectral7 at the category level supported by the authorized repository inventory and README review: applied AI, logistics, communications, and knowledge systems. Do not publish private implementation, customer, infrastructure, product-specification, or operational details. Do not imply availability or commercial outcomes from repository presence.
 
 Use only published writing for the studio's convictions. Keep copy brief and specific, with no new em dashes or criticism of named people or companies. Preserve all layout and asset code. Synchronize the personal homepage's organization summaries so the two sites agree. Deliver scoped ready PRs and publish under the approved content-update authority, preserving existing Pages, Mint, and project-updater behavior. DNS and credential settings are excluded.
 
