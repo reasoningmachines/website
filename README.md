@@ -17,7 +17,7 @@ Open http://127.0.0.1:4173. The server binds to loopback and serves only four al
 
 ## Scope
 
-One static page with an introduction, four areas of work, approach, and contact. Local system fonts and an inline SVG keep it self-contained. Pointer motion is bounded inside the illustration and disabled for reduced motion and coarse pointers. No analytics, form service, cookies, API, or backend.
+One static page with an introduction, areas of work, approach, and contact. Local system fonts and an inline SVG keep it self-contained. Pointer motion is bounded inside the illustration and disabled for reduced motion and coarse pointers. No analytics, form service, cookies, API, or backend.
 
 ## Positioning and remaining details
 
