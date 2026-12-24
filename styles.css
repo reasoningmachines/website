@@ -40,6 +40,9 @@ h2 { font-size:clamp(38px,4vw,58px); line-height:1.08; font-weight:400; letter-s
 h3 { font-size:30px; line-height:1.2; font-weight:400; letter-spacing:-1px; margin-bottom:8px; }
 .work-row p { font-size:18px; line-height:1.6; margin-bottom:0; }
 .work-row .detail { color:var(--muted); font-size:16px; margin-top:7px; }
+.work-row--product > div { grid-column:2; }
+.work-row .product-kind { color:var(--muted); font:14px/1.5 'Courier New',monospace; margin-bottom:7px; }
+.work-row--product .text-link { text-decoration:underline; }
 .text-link { justify-self:end; font-size:16px; line-height:1.5; white-space:nowrap; text-decoration:none; padding-block:12px; }
 .text-link span { margin-left:12px; }
 .forthcoming { justify-self:end; font:14px/1.5 'Courier New',monospace; color:var(--muted); }
